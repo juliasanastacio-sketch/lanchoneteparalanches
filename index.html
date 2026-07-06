@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanchonete</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="geral">
+        <h1>Pedido 🍔</h1>
+        <input type="text" placeholder="Nome do Cliente:" id="nome"><br><br>
+        <select id="lanche">
+            <option value="0">Selecione um lanche</option>
+            <option value="1">1- Hambúrguer(R$18)</option>
+            <option value="2">2- Pizza(R$35)</option>
+            <option value="3">3- Refrigerante(R$8)</option>
+            <option value="4">4- Suco(R$10)</option>
+        </select>
+        <input type="number" placeholder="QTD" id="qts" ><br><br>
+        <button onclick="pedido()">Calcular total</button><br><br>
+        <div id="sim">Total:</div><br>
+
+    </div>
+    
+</body>
+</html>
